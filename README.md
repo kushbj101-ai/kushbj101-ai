@@ -35,7 +35,7 @@
 | :--- | :--- | :--- | :--- |
 | **Automated CI/CD Pipeline** | Jenkins & GitHub | Automated build & test pipeline triggered on repository push via webhooks | [Repo ↗](https://github.com/kushbj101-ai) |
 | **Containerized Deployment** | Docker & Compose | Multi-service orchestration, container networking, and volume persistence | [Repo ↗](https://github.com/kushbj101-ai) |
-| **Cloud Hosting & Continuous Delivery** | Vercel / Netlify / Render | Automated preview builds, environment configuration, and zero-downtime deploys | [Portfolio ↗](https://YOUR_PORTFOLIO_URL) |
+| **Cloud Hosting & Continuous Delivery** | Vercel / Netlify / Render | Automated preview builds, environment configuration, and zero-downtime deploys | [Portfolio ↗](https://my-portfolio-kohl-chi-54.vercel.app) |
 
 ---
 
