@@ -42,12 +42,11 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kushbj101-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kushbj101-ai&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=kushbj101-ai&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
+
+  <img src="https://streak-stats.demolab.com/?user=kushbj101-ai&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
+
 </div>
 
 ---
-
-<div align="center">
-  <sub>Automating workflows • Shipping reliable infrastructure. Built by Kush Bhardwaj.</sub>
-</div>
