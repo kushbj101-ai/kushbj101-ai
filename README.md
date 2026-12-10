@@ -7,7 +7,7 @@
   Passionate about automation, CI/CD pipeline architecture, containerization, and modern cloud deployment workflows.
 </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/kush-bhardwaj-269677424)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kushbj101-ai)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://my-portfolio-kohl-chi-54.vercel.app)
 
